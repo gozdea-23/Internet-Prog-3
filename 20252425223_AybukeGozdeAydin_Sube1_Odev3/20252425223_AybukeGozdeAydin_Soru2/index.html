@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Alışveriş Sepeti</title>
+</head>
+<body>
+    <h2>Alışveriş Sepeti Hesaplama</h2>
+    <form action="sepet_toplam.php" method="POST">
+        <div>
+            <label for="urun_adi">Ürün Adı:</label>
+            <input type="text" id="urun_adi" name="urun_adi" required>
+        </div>
+        <br>
+        <div>
+            <label for="urun_fiyati">Ürün Fiyatı:</label>
+            <input type="number" step="0.01" id="urun_fiyati" name="urun_fiyati" required>
+        </div>
+        <br>
+        <div>
+            <label for="adet">Adet:</label>
+            <input type="number" id="adet" name="adet" required>
+        </div>
+        <br>
+        <div>
+            <label for="kdv">KDV Oranı (%):</label>
+            <input type="number" id="kdv" name="kdv" min="20" required>
+        </div>
+        <br>
+        <div>
+            <label for="indirim_kodu">İndirim Kodu (%):</label>
+            <input type="text" id="indirim_kodu" name="indirim_kodu">
+        </div>
+        <br>
+        <button type="submit">Hesapla</button>
+    </form>
+</body>
+</html>
